@@ -17,7 +17,7 @@ export async function POST(request: NextRequest) {
     const isAllowed = await checkRateLimit(clientIp);
     if (!isAllowed) {
       return NextResponse.json(
-        { error: 'Rate limit exceeded. Please try again later.' },
+        { error: 'Rate limit exceeded. Please try again after 10 minutes.' },
         { status: 429 }
       );
     }

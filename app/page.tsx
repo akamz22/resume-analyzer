@@ -83,7 +83,7 @@ export default function Home() {
         {/* Header */}
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold text-gray-900 mb-4">
-            AI Resume Analyzer
+               AI Enabled Resume Screening System          
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
             Upload your resume and job description to get instant AI-powered analysis,
@@ -132,7 +132,7 @@ export default function Home() {
                 Job Description
               </label>
               <textarea
-                className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent resize-none"
+                className="w-full px-4 py-3 text-black border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent resize-none"
                 rows={8}
                 placeholder="Paste the job description here..."
                 value={jobDescription}
